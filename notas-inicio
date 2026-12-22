@@ -1,0 +1,4 @@
+Arquitectura y truco de memoria: Es un MoE multimodal (texto, imagen y video) con ~35B totales (~3B–3.8B activos por token) y ventana nativa de 1M de tokens, pero suma una tabla de n-grams / PLE (~20.5B). Eso hace que el archivo descargado sea grande (en 4-bit ronda los ~36 GB si incluye/cuenta la tabla completa), aunque parte de esa tabla puede descargarse/leerse desde disco en motores compatibles.   
+
+Razonamiento: Trae modos de esfuerzo (off, low, high, xhigh); en benchmarks independientes puede ser muy capaz en agentes/código, pero a veces consume muchos tokens de razonamiento y se vuelve lento en local.   
+
